@@ -4,7 +4,7 @@ PromptFence is a local Streamlit security and privacy gateway prototype that sca
 
 > **Academic Project — Air University (Department of Creative Technologies, Faculty of Computing & AI)**  
 > **Course:** Information Security (`BSAI-VII-B`) · **Instructor:** Mr. Nasir Ayub  
-> **Team:** Sham Lal (`231183`) · Muhammad Zain Mehdi (`231199`) · Ali Hussain (`231141`)
+> **Team:** Sham Lal · Muhammad Zain Mehdi · Ali Hussain 
 
 ---
 
