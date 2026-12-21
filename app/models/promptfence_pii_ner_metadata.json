@@ -1,0 +1,25 @@
+{
+  "dataset": "shenhao/PII-Bench",
+  "configuration": "default",
+  "source_splits": [
+    "single",
+    "multi",
+    "hard",
+    "distract"
+  ],
+  "rows_before_deduplication": 2842,
+  "unique_descriptions": 1421,
+  "annotated_entity_strings": 37481,
+  "located_entity_strings": 37481,
+  "entity_location_coverage": 1.0,
+  "training_descriptions": 994,
+  "validation_descriptions": 213,
+  "test_descriptions": 214,
+  "test_entity_precision": 0.956793336803748,
+  "test_entity_recall": 0.981313400961025,
+  "test_entity_f1": 0.9688982604111754,
+  "test_token_accuracy": 0.9968611833001452,
+  "test_token_macro_f1": 0.9890403945611623,
+  "model": "DictVectorizer + SGDClassifier(modified_huber)",
+  "random_seed": 42
+}
